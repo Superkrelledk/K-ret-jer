@@ -1,0 +1,14 @@
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\Køretøjer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\Køretøjer.AssemblyInfoInputs.cache
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\Køretøjer.AssemblyInfo.cs
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\Køretøjer.csproj.CoreCompileInputs.cache
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\bin\Debug\net8.0\Køretøjer.exe
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\bin\Debug\net8.0\Køretøjer.deps.json
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\bin\Debug\net8.0\Køretøjer.runtimeconfig.json
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\bin\Debug\net8.0\Køretøjer.dll
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\bin\Debug\net8.0\Køretøjer.pdb
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\Køretøjer.dll
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\refint\Køretøjer.dll
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\Køretøjer.pdb
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\Køretøjer.genruntimeconfig.cache
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\ref\Køretøjer.dll

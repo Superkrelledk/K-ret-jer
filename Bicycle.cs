@@ -17,6 +17,7 @@ namespace Køretøjer
         public override void Drive()
         {
             System.Console.WriteLine("The bicycle is pedaling");
+            System.Console.WriteLine($"Has bell: {HasBell}");
         }
     }
 }

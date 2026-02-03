@@ -12,3 +12,4 @@ C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\refint\Køre
 C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\Køretøjer.pdb
 C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\Køretøjer.genruntimeconfig.cache
 C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\ref\Køretøjer.dll
+C:\Users\u50716\Desktop\IntroOpgaverH1\Køretøjer\obj\Debug\net8.0\Køretøjer.sourcelink.json
